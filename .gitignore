@@ -218,3 +218,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Progetto BOSS: File pesanti e Dataset ---
+*.pt
+weights/
+runs/
+
+# Immagini del dataset
+data/homeobjects_3k/data/
+*.jpg
+*.jpeg
+*.png
+
+# Output di benchmark e visualizzazioni pesanti
+output/

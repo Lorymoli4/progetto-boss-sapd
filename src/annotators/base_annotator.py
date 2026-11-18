@@ -1,11 +1,11 @@
 from abc import ABC, abstractmethod
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Optional
 
 
 class BaseAnnotator(ABC):
     """
     Interfaccia Strategy per gli etichettatori (RF2).
-    Permette di scambiare il modello (YOLO-World, Grounding DINO, ecc.)
+    Permette di scambiare il modello (YOLO-World, YOLOv8 tradizionale, ecc.)
     senza modificare la pipeline di active learning.
     """
 
@@ -13,11 +13,14 @@ class BaseAnnotator(ABC):
         self.confidence_threshold = confidence_threshold
 
     @abstractmethod
-    def predict(self, image_path: str, text_prompts: List[str]) -> List[Dict[str, Any]]:
+    def predict(self, image_path: str, text_prompts: Optional[List[str]] = None) -> List[Dict[str, Any]]:
         """
-        Esegue l'inferenza su un'immagine usando i prompt testuali (RF3).
+        Esegue l'inferenza su un'immagine.
 
-        Ritorna una lista di rilevamenti nel formato:
+        Se il modello supporta l'open-vocabulary (RF3), usa i prompt testuali forniti.
+        Se è un rilevatore tradizionale, opera sul proprio vocabolario predefinito.
+
+        Ritorna una lista di rilevamenti standardizzata:
         [
             {
                 "bbox_xyxy": [x1, y1, x2, y2],

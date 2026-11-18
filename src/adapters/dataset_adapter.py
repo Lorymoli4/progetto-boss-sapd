@@ -82,3 +82,16 @@ class COCODatasetAdapter:
             })
 
         return boss_frame
+
+    def get_all_text_prompts(self) -> List[str]:
+        """
+        Estrae e appiattisce tutti i sinonimi e descrittori dal vocabolario
+        nidificato per passarli a YOLO-World (RF3).
+        """
+        flat_prompts = []
+        for main_class, synonyms in self.vocabulary.items():
+            if isinstance(synonyms, list):
+                flat_prompts.extend(synonyms)
+            else:
+                flat_prompts.append(str(main_class))
+        return flat_prompts

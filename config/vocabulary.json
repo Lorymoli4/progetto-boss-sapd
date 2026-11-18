@@ -1,11 +1,51 @@
+
 {
     "target_classes": {
         "door": [
             "door",
-            "wooden door"
+            "wooden door",
+            "open door",
+            "closed door",
+            "partially open door"
         ],
         "curb": [
-            "curb"
+            "curb",
+            "step down"
+        ],
+        "stairs": [
+            "stairs",
+            "step",
+            "flight of stairs"
+        ],
+        "pole": [
+            "pole",
+            "lamp post",
+            "sign post"
+        ],
+        "barrier": [
+            "barrier",
+            "bollard",
+            "fence",
+            "guardrail"
+        ],
+        "bench": [
+            "bench"
+        ],
+        "trash_can": [
+            "trash can",
+            "dumpster"
+        ],
+        "pothole": [
+            "pothole"
+        ],
+        "bed": [
+            "bed",
+            "sofa",
+            "couch"
+        ],
+        "rug": [
+            "rug",
+            "carpet"
         ]
     }
 }

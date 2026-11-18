@@ -1,0 +1,22 @@
+services:
+  boss-core:
+    build: .
+    container_name: boss_project_container
+    #runtime: nvidia
+    #deploy:
+    #  resources:
+    #    reservations:
+    #      devices:
+    #        - driver: nvidia
+    #          count: 1
+    #          capabilities: [gpu]
+    volumes:
+      - .:/app
+      - ./data:/app/data              # Mappa la cartella dei dataset
+      - ~/fiftyone:/root/fiftyone     # Persistenza dataset scaricati da FiftyOne
+      - ~/.fiftyone:/root/.fiftyone   # Persistenza configurazione FiftyOne
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - PYTHONUNBUFFERED=1
+    stdin_open: true
+    tty: true
