@@ -52,10 +52,6 @@ progetto-boss-sapd/
 │   │   ├── incremental_dataset_diversity.json
 │   │   ├── incremental_dataset_random.json
 │   │   └── incremental_dataset_uncertainty.json
-│   └── test_annotators/                      # Output visivi diagnostici dei singoli annotatori
-│       ├── test_yolo-world.jpg
-│       └── test_yolov8n.jpg
-│
 ├── src/
 │   ├── active_learning/
 │   │   └── strategies.py                     # Strategie Random, Uncertainty e Diversity
