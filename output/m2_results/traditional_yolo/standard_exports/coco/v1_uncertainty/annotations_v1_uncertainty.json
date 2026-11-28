@@ -1,0 +1,137 @@
+{
+    "info": {
+        "description": "Dataset incrementale BOSS SAPD - Versione v1_uncertainty",
+        "version": "v1_uncertainty",
+        "year": 2026,
+        "contributor": "Active Learning & Simulated Oracle Pipeline",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        }
+    },
+    "licenses": [
+        {
+            "id": 1,
+            "name": "Research Only",
+            "url": ""
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "obstacle"
+        }
+    ],
+    "images": [
+        {
+            "id": 42,
+            "file_name": "000000016249.jpg",
+            "width": 500,
+            "height": 365
+        },
+        {
+            "id": 77,
+            "file_name": "000000031248.jpg",
+            "width": 500,
+            "height": 333
+        },
+        {
+            "id": 25,
+            "file_name": "000000010707.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 92,
+            "file_name": "000000037740.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 96,
+            "file_name": "000000039477.jpg",
+            "width": 640,
+            "height": 421
+        }
+    ],
+    "annotations": [
+        {
+            "id": 1,
+            "image_id": 42,
+            "category_id": 6,
+            "bbox": [
+                222.9,
+                199.99,
+                63.11,
+                112.74
+            ],
+            "area": 7115.02,
+            "iscrowd": 0,
+            "provenance": {
+                "annotator_model": "yolov8n-traditional",
+                "strategy": "Uncertainty",
+                "confidence_threshold": 0.55,
+                "source": "oracle_verified"
+            }
+        },
+        {
+            "id": 2,
+            "image_id": 42,
+            "category_id": 6,
+            "bbox": [
+                29.44,
+                200.78,
+                143.44,
+                148.89
+            ],
+            "area": 21356.78,
+            "iscrowd": 0,
+            "provenance": {
+                "annotator_model": "yolov8n-traditional",
+                "strategy": "Uncertainty",
+                "confidence_threshold": 0.55,
+                "source": "oracle_verified"
+            }
+        },
+        {
+            "id": 3,
+            "image_id": 42,
+            "category_id": 6,
+            "bbox": [
+                376.25,
+                153.6,
+                94.39,
+                108.14
+            ],
+            "area": 10207.33,
+            "iscrowd": 0,
+            "provenance": {
+                "annotator_model": "yolov8n-traditional",
+                "strategy": "Uncertainty",
+                "confidence_threshold": 0.55,
+                "source": "oracle_verified"
+            }
+        },
+        {
+            "id": 4,
+            "image_id": 42,
+            "category_id": 6,
+            "bbox": [
+                324.81,
+                182.29,
+                74.64,
+                99.25
+            ],
+            "area": 7408.02,
+            "iscrowd": 0,
+            "provenance": {
+                "annotator_model": "yolov8n-traditional",
+                "strategy": "Uncertainty",
+                "confidence_threshold": 0.55,
+                "source": "oracle_verified"
+            }
+        }
+    ]
+}

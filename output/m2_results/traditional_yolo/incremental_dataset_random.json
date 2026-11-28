@@ -1,0 +1,162 @@
+[
+    {
+        "image_id": 12,
+        "file_name": "000000004495.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.8565,
+                "bbox": [
+                    202.85,
+                    199.91,
+                    499.38,
+                    374.36
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 2,
+        "file_name": "000000000632.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bed",
+                "score": 0.9084,
+                "bbox": [
+                    0.1,
+                    278.98,
+                    398.55,
+                    478.42
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 21,
+                "image_id": 2,
+                "category_id": 5,
+                "bbox": [
+                    3.27,
+                    266.85,
+                    401.23,
+                    208.25
+                ],
+                "area": 83556.1475,
+                "iscrowd": 0,
+                "supercategory": "furniture"
+            }
+        ]
+    },
+    {
+        "image_id": 72,
+        "file_name": "000000029596.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.9219,
+                "bbox": [
+                    0.18,
+                    256.7,
+                    252.22,
+                    424.97
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 23,
+        "file_name": "000000010092.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bed",
+                "score": 0.7046,
+                "bbox": [
+                    89.55,
+                    56.98,
+                    437.78,
+                    414.95
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 236,
+                "image_id": 23,
+                "category_id": 5,
+                "bbox": [
+                    93.61000000000001,
+                    187.21,
+                    345.76,
+                    189.12
+                ],
+                "area": 65390.1312,
+                "iscrowd": 0,
+                "supercategory": "furniture"
+            }
+        ]
+    },
+    {
+        "image_id": 99,
+        "file_name": "000000039956.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bed",
+                "score": 0.8371,
+                "bbox": [
+                    0.54,
+                    206.92,
+                    364.02,
+                    422.74
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 1169,
+                "image_id": 99,
+                "category_id": 5,
+                "bbox": [
+                    0.96,
+                    211.77,
+                    360.79,
+                    193.83
+                ],
+                "area": 69931.9257,
+                "iscrowd": 0,
+                "supercategory": "furniture"
+            }
+        ]
+    }
+]

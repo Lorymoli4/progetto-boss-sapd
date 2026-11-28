@@ -1,0 +1,174 @@
+[
+    {
+        "image_id": 97,
+        "file_name": "000000039484.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "lamp post",
+                "score": 0.5621,
+                "bbox": [
+                    391.18,
+                    86.98,
+                    446.81,
+                    333.24
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 42,
+        "file_name": "000000016249.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bench",
+                "score": 0.5702,
+                "bbox": [
+                    28.81,
+                    200.36,
+                    141.85,
+                    350.34
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 438,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    222.9,
+                    199.99,
+                    63.11,
+                    112.74
+                ],
+                "area": 7115.0214,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 440,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    29.44,
+                    200.78000000000003,
+                    143.44,
+                    148.89
+                ],
+                "area": 21356.7816,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 441,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    376.25,
+                    153.6,
+                    94.39,
+                    108.14
+                ],
+                "area": 10207.3346,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 442,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    324.81,
+                    182.29,
+                    74.64,
+                    99.25000000000001
+                ],
+                "area": 7408.020000000001,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            }
+        ]
+    },
+    {
+        "image_id": 45,
+        "file_name": "000000016958.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "carpet",
+                "score": 0.596,
+                "bbox": [
+                    65.48,
+                    331.65,
+                    640.0,
+                    428.0
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 40,
+        "file_name": "000000015335.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "sofa",
+                "score": 0.5977,
+                "bbox": [
+                    3.71,
+                    156.15,
+                    638.23,
+                    479.21
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 50,
+        "file_name": "000000018150.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "sofa",
+                "score": 0.6699,
+                "bbox": [
+                    0.43,
+                    86.84,
+                    313.26,
+                    253.24
+                ]
+            }
+        ],
+        "verified_annotations": []
+    }
+]

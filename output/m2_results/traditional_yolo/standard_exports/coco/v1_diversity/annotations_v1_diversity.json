@@ -1,0 +1,80 @@
+{
+    "info": {
+        "description": "Dataset incrementale BOSS SAPD - Versione v1_diversity",
+        "version": "v1_diversity",
+        "year": 2026,
+        "contributor": "Active Learning & Simulated Oracle Pipeline",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        }
+    },
+    "licenses": [
+        {
+            "id": 1,
+            "name": "Research Only",
+            "url": ""
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "obstacle"
+        }
+    ],
+    "images": [
+        {
+            "id": 2,
+            "file_name": "000000000632.jpg",
+            "width": 640,
+            "height": 483
+        },
+        {
+            "id": 35,
+            "file_name": "000000013923.jpg",
+            "width": 640,
+            "height": 427
+        },
+        {
+            "id": 12,
+            "file_name": "000000004495.jpg",
+            "width": 500,
+            "height": 375
+        },
+        {
+            "id": 25,
+            "file_name": "000000010707.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 70,
+            "file_name": "000000027186.jpg",
+            "width": 640,
+            "height": 428
+        }
+    ],
+    "annotations": [
+        {
+            "id": 1,
+            "image_id": 2,
+            "category_id": 5,
+            "bbox": [
+                3.27,
+                266.85,
+                401.23,
+                208.25
+            ],
+            "area": 83556.15,
+            "iscrowd": 0,
+            "provenance": {
+                "annotator_model": "yolov8n-traditional",
+                "strategy": "Diversity",
+                "confidence_threshold": 0.55,
+                "source": "oracle_verified"
+            }
+        }
+    ]
+}

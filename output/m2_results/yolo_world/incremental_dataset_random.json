@@ -1,0 +1,209 @@
+[
+    {
+        "image_id": 25,
+        "file_name": "000000010707.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "sofa",
+                "score": 0.927,
+                "bbox": [
+                    0.0,
+                    194.02,
+                    282.54,
+                    431.88
+                ]
+            },
+            {
+                "class_name": "sofa",
+                "score": 0.9101,
+                "bbox": [
+                    323.67,
+                    222.91,
+                    639.89,
+                    480.0
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 2,
+        "file_name": "000000000632.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bed",
+                "score": 0.8003,
+                "bbox": [
+                    0.14,
+                    276.47,
+                    400.7,
+                    482.4
+                ]
+            },
+            {
+                "class_name": "rug",
+                "score": 0.795,
+                "bbox": [
+                    457.32,
+                    365.53,
+                    493.13,
+                    406.43
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 21,
+                "image_id": 2,
+                "category_id": 5,
+                "bbox": [
+                    3.27,
+                    266.85,
+                    401.23,
+                    208.25
+                ],
+                "area": 83556.1475,
+                "iscrowd": 0,
+                "supercategory": "furniture"
+            }
+        ]
+    },
+    {
+        "image_id": 47,
+        "file_name": "000000017379.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "trash can",
+                "score": 0.9276,
+                "bbox": [
+                    195.48,
+                    402.96,
+                    246.99,
+                    448.15
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 43,
+        "file_name": "000000016439.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "trash can",
+                "score": 0.913,
+                "bbox": [
+                    61.27,
+                    431.79,
+                    154.21,
+                    480.0
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 42,
+        "file_name": "000000016249.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bench",
+                "score": 0.5702,
+                "bbox": [
+                    28.81,
+                    200.36,
+                    141.85,
+                    350.34
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 438,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    222.9,
+                    199.99,
+                    63.11,
+                    112.74
+                ],
+                "area": 7115.0214,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 440,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    29.44,
+                    200.78000000000003,
+                    143.44,
+                    148.89
+                ],
+                "area": 21356.7816,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 441,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    376.25,
+                    153.6,
+                    94.39,
+                    108.14
+                ],
+                "area": 10207.3346,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 442,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    324.81,
+                    182.29,
+                    74.64,
+                    99.25000000000001
+                ],
+                "area": 7408.020000000001,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            }
+        ]
+    }
+]

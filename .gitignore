@@ -230,5 +230,7 @@ data/homeobjects_3k/data/
 *.jpeg
 *.png
 
-# Output di benchmark e visualizzazioni pesanti
-output/
+# Output di benchmark e visualizzazioni pesanti (tranne i risultati ufficiali M2)
+output/*
+!output/m2_results/
+!output/m2_results/**/*.jpg

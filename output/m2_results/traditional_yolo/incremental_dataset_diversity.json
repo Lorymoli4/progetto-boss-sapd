@@ -1,0 +1,132 @@
+[
+    {
+        "image_id": 2,
+        "file_name": "000000000632.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bed",
+                "score": 0.9084,
+                "bbox": [
+                    0.1,
+                    278.98,
+                    398.55,
+                    478.42
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 21,
+                "image_id": 2,
+                "category_id": 5,
+                "bbox": [
+                    3.27,
+                    266.85,
+                    401.23,
+                    208.25
+                ],
+                "area": 83556.1475,
+                "iscrowd": 0,
+                "supercategory": "furniture"
+            }
+        ]
+    },
+    {
+        "image_id": 35,
+        "file_name": "000000013923.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.7617,
+                "bbox": [
+                    8.3,
+                    198.9,
+                    180.05,
+                    314.81
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 12,
+        "file_name": "000000004495.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.8565,
+                "bbox": [
+                    202.85,
+                    199.91,
+                    499.38,
+                    374.36
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 25,
+        "file_name": "000000010707.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.6072,
+                "bbox": [
+                    0.0,
+                    186.0,
+                    279.68,
+                    413.99
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 70,
+        "file_name": "000000027186.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.7576,
+                "bbox": [
+                    149.53,
+                    156.27,
+                    639.75,
+                    422.96
+                ]
+            }
+        ],
+        "verified_annotations": []
+    }
+]

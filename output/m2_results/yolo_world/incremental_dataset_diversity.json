@@ -1,0 +1,192 @@
+[
+    {
+        "image_id": 1,
+        "file_name": "000000000139.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "carpet",
+                "score": 0.8572,
+                "bbox": [
+                    123.36,
+                    358.12,
+                    471.74,
+                    426.0
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 98,
+        "file_name": "000000039769.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "sofa",
+                "score": 0.7321,
+                "bbox": [
+                    0.09,
+                    0.1,
+                    640.0,
+                    478.13
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 1166,
+                "image_id": 98,
+                "category_id": 5,
+                "bbox": [
+                    1.07,
+                    1.18,
+                    638.93,
+                    477.85
+                ],
+                "area": 305312.7005,
+                "iscrowd": 0,
+                "supercategory": "furniture"
+            }
+        ]
+    },
+    {
+        "image_id": 90,
+        "file_name": "000000036844.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "rug",
+                "score": 0.8549,
+                "bbox": [
+                    312.92,
+                    291.4,
+                    444.22,
+                    350.21
+                ]
+            },
+            {
+                "class_name": "sofa",
+                "score": 0.8232,
+                "bbox": [
+                    181.94,
+                    254.84,
+                    331.58,
+                    378.54
+                ]
+            },
+            {
+                "class_name": "sofa",
+                "score": 0.6668,
+                "bbox": [
+                    419.34,
+                    283.52,
+                    561.84,
+                    409.27
+                ]
+            },
+            {
+                "class_name": "carpet",
+                "score": 0.6549,
+                "bbox": [
+                    310.63,
+                    291.79,
+                    444.46,
+                    349.83
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 35,
+        "file_name": "000000013923.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "sofa",
+                "score": 0.9459,
+                "bbox": [
+                    9.68,
+                    199.3,
+                    180.16,
+                    332.25
+                ]
+            },
+            {
+                "class_name": "carpet",
+                "score": 0.8183,
+                "bbox": [
+                    29.14,
+                    256.1,
+                    368.62,
+                    365.5
+                ]
+            },
+            {
+                "class_name": "rug",
+                "score": 0.7318,
+                "bbox": [
+                    18.78,
+                    255.92,
+                    366.63,
+                    367.97
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 61,
+        "file_name": "000000023899.jpg",
+        "provenance": {
+            "annotator_model": "yolov8s-world",
+            "strategy": "Diversity",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bed",
+                "score": 0.804,
+                "bbox": [
+                    3.28,
+                    99.44,
+                    640.0,
+                    425.0
+                ]
+            },
+            {
+                "class_name": "sofa",
+                "score": 0.6757,
+                "bbox": [
+                    9.9,
+                    101.13,
+                    639.11,
+                    425.0
+                ]
+            }
+        ],
+        "verified_annotations": []
+    }
+]

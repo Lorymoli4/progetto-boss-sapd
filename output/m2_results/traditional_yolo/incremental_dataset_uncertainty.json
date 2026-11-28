@@ -1,0 +1,174 @@
+[
+    {
+        "image_id": 42,
+        "file_name": "000000016249.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "bench",
+                "score": 0.5851,
+                "bbox": [
+                    29.82,
+                    200.93,
+                    138.46,
+                    348.94
+                ]
+            }
+        ],
+        "verified_annotations": [
+            {
+                "id": 438,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    222.9,
+                    199.99,
+                    63.11,
+                    112.74
+                ],
+                "area": 7115.0214,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 440,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    29.44,
+                    200.78000000000003,
+                    143.44,
+                    148.89
+                ],
+                "area": 21356.7816,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 441,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    376.25,
+                    153.6,
+                    94.39,
+                    108.14
+                ],
+                "area": 10207.3346,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            },
+            {
+                "id": 442,
+                "image_id": 42,
+                "category_id": 6,
+                "bbox": [
+                    324.81,
+                    182.29,
+                    74.64,
+                    99.25000000000001
+                ],
+                "area": 7408.020000000001,
+                "iscrowd": 0,
+                "supercategory": "outdoor"
+            }
+        ]
+    },
+    {
+        "image_id": 77,
+        "file_name": "000000031248.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.5998,
+                "bbox": [
+                    190.33,
+                    234.62,
+                    371.82,
+                    330.81
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 25,
+        "file_name": "000000010707.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.6072,
+                "bbox": [
+                    0.0,
+                    186.0,
+                    279.68,
+                    413.99
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 92,
+        "file_name": "000000037740.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.6124,
+                "bbox": [
+                    0.25,
+                    331.11,
+                    140.17,
+                    479.5
+                ]
+            }
+        ],
+        "verified_annotations": []
+    },
+    {
+        "image_id": 96,
+        "file_name": "000000039477.jpg",
+        "provenance": {
+            "annotator_model": "yolov8n-traditional",
+            "strategy": "Uncertainty",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        },
+        "pre_labels": [
+            {
+                "class_name": "couch",
+                "score": 0.6739,
+                "bbox": [
+                    340.7,
+                    222.07,
+                    593.76,
+                    417.27
+                ]
+            }
+        ],
+        "verified_annotations": []
+    }
+]
