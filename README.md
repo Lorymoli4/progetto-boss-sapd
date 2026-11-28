@@ -1,9 +1,9 @@
 # Progetto BOSS - SAPD
 > Toolkit modulare di etichettatura assistita e Active Learning per il rilevamento ostacoli nella navigazione assistiva.
 
-Repository ufficiale del **Gruppo 46** per il corso di **Sviluppo di Applicazioni e Piattaforme Dati (SAPD)** (Architectural Design & Development).  
+Repository ufficiale del **Gruppo 46** per il corso di **Software Architecture and Pattern Design**.  
 Autore: **Lorenzo Moliterni**  
-Branch attivo: `milestone-2` | Tag di rilascio: `m1`, `m2`
+Branch attivo: `main` | Tag di rilascio: `m1`, `m2`
 
 ---
 
@@ -20,9 +20,9 @@ Il sistema implementa una pipeline **Pipes-and-Filters** organizzata a strati (*
 - **Active Learning Engine & Oracle Simulator (`ActiveLearningStrategies` - RF4, RF5):**  
   Implementa tre strategie di selezione *pool-based* (**Random**, **Uncertainty Sampling**, **Diversity Sampling**) con budget fisso ($K=5$) e simula la convalida dell'Oracolo per mitigare il *label noise* prima dell'esportazione.
 - **Configurazione Semantica Esterna (RF3):**  
-  Le categorie target e i prompt testuali risiedono esternamente nel file dichiarativo `config/vocabulary.json`[cite: 3].
+  Le categorie target e i prompt testuali risiedono esternamente nel file dichiarativo `config/vocabulary.json`.
 - **Riproducibilità Deterministica e Containerizzazione (RNF1):**  
-  Fissaggio centralizzato dei generatori pseudo-casuali (`random`, `numpy`, `torch`) in `src/utils/utils.py`[cite: 4] e isolamento completo dell'ambiente tramite `Dockerfile` e `docker-compose.yaml`[cite: 1, 4].
+  Fissaggio centralizzato dei generatori pseudo-casuali (`seed=42`) e isolamento completo dell'ambiente tramite `Dockerfile` e `docker-compose.yaml`.
 
 ---
 
@@ -43,15 +43,26 @@ progetto-boss-sapd/
 ├── docs/                                     # Documentazione tecnica e relazioni (M1, M2, Design)
 │
 ├── output/
-│   ├── m2_results/
-│   │   ├── diversity/                        # Output e metriche strategia Diversity Sampling
-│   │   ├── random/                           # Output e metriche strategia Random Sampling
-│   │   ├── uncertainty/                      # Output e metriche strategia Uncertainty Sampling
-│   │   ├── standard_exports/                 # Dataset convalidati (JSON COCO e labels YOLO)
-│   │   ├── benchmark_metrics_report.json     # Report comparativo completo delle strategie
-│   │   ├── incremental_dataset_diversity.json
-│   │   ├── incremental_dataset_random.json
-│   │   └── incremental_dataset_uncertainty.json
+│   └── m2_results/
+│       ├── yolo_world/                       # Risultati benchmark Teacher (yolov8s-world)
+│       │   ├── diversity/                    # Anteprime visive strategia Diversity (embedding HSV)
+│       │   ├── random/                       # Anteprime visive strategia Random
+│       │   ├── uncertainty/                  # Anteprime visive strategia Uncertainty
+│       │   ├── standard_exports/             # Dataset convalidati (JSON COCO e labels YOLO)
+│       │   ├── benchmark_metrics_report.json # Report metriche (Precision, Recall, Conf. e ms/img)
+│       │   ├── incremental_dataset_diversity.json
+│       │   ├── incremental_dataset_random.json
+│       │   └── incremental_dataset_uncertainty.json
+│       └── traditional_yolo/                 # Risultati benchmark Baseline (yolov8n-traditional)
+│           ├── diversity/
+│           ├── random/
+│           ├── uncertainty/
+│           ├── standard_exports/
+│           ├── benchmark_metrics_report.json
+│           ├── incremental_dataset_diversity.json
+│           ├── incremental_dataset_random.json
+│           └── incremental_dataset_uncertainty.json
+│
 ├── src/
 │   ├── active_learning/
 │   │   └── strategies.py                     # Strategie Random, Uncertainty e Diversity
@@ -71,21 +82,17 @@ progetto-boss-sapd/
 ├── weights/                                  # Pesi dei modelli neurali (yolov8s-world, yolov8n)
 │
 ├── download_dataset.py                       # Script di download e campionamento COCO via FiftyOne
-├── main.py                                   # Entry-point principale della pipeline M2
-├── Dockerfile                               # Definizione immagine container riproducibile
+├── main.py                                   # Entry-point pipeline M2 (benchmark deterministico ed export)
+├── Dockerfile                                # Definizione immagine container riproducibile
 ├── docker-compose.yaml                       # Orchestrazione ambiente di esecuzione
 ├── .dockerignore
 ├── requirements.txt                          # Dipendenze Python di progetto
 ├── LICENSE                                   # Licenza del repository
 └── README.md                                 # Documentazione formale del repository
 
-
----
-
 ## Esecuzione e Riproducibilità
 
-> **Prerequisito Dati:** Poiché i dataset locali (`data/`) sono esclusi dal controllo di versione (`.gitignore`), è necessario scaricare e campionare il pool di immagini eseguendo `download_dataset.py` **prima** di avviare la pipeline principale (`main.py`)[cite: 1, 3, 4].
-
+Prerequisito Dati: Poiché i dataset locali (data/) sono esclusi dal controllo di versione (.gitignore), è necessario scaricare e campionare il pool di immagini eseguendo download_dataset.py prima di avviare la pipeline principale (main.py)
 ### 1. Esecuzione Locale
 ```bash
 # Installazione delle dipendenze
@@ -103,8 +110,8 @@ python main.py
 # Step 1: Costruzione dell'immagine e download del dataset (se non ancora presente localmente)
 docker compose run --rm --build boss-core python download_dataset.py
 
-# Step 2: Esecuzione della pipeline principale
+# Step 2: Esecuzione della pipeline principale (genera i risultati per l'etichettatore selezionato in main.py)
 docker compose up
 
 
-Al termine dell'esecuzione, i dataset convalidati dall'Oracolo vengono esportati automaticamente in `output/m2_results/standard_exports/` nei formati interoperabili MS-COCO (`annotations_v1_<strategia>.json`) e YOLO (`labels/*.txt`, mappati sulla macro-classe unificata `0: obstacle`), accompagnati dal report comparativo `output/m2_results/benchmark_metrics_report.json`[cite: 3].
+Al termine dell'esecuzione, i dataset convalidati dall'Oracolo vengono esportati automaticamente in `output/m2_results/<annotator>/standard_exports/` (dove `<annotator>` è `yolo_world` oppure `traditional_yolo`) nei formati interoperabili MS-COCO (`annotations_v1_<strategia>.json`) e YOLO (`labels/*.txt`, mappati sulla macro-classe unificata `0: obstacle`), accompagnati dal rispettivo report comparativo `output/m2_results/<annotator>/benchmark_metrics_report.json`.
