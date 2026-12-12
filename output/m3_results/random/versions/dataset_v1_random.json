@@ -1,0 +1,170 @@
+{
+  "schema_version": "boss.perception/0.1",
+  "dataset_version": "v1",
+  "strategy": "Random",
+  "annotator": "CompositeAnnotator",
+  "created_at": "2026-12-05T18:25:16.352508+00:00",
+  "total_images": 5,
+  "images": [
+    {
+      "image_id": 23,
+      "file_name": "000000010092.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000010092.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [
+        {
+          "class_name": "bed",
+          "score": 0.7061,
+          "bbox": [
+            90.78,
+            51.56,
+            438.96,
+            420.7
+          ]
+        }
+      ],
+      "verified_annotations": [
+        {
+          "id": 236,
+          "image_id": 23,
+          "category_id": 1,
+          "bbox": [
+            93.61000000000001,
+            187.21,
+            345.76,
+            189.12
+          ],
+          "area": 65390.1312,
+          "iscrowd": 0,
+          "supercategory": "furniture"
+        }
+      ],
+      "cycle_added": 1
+    },
+    {
+      "image_id": 96,
+      "file_name": "000000039477.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000039477.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [
+        {
+          "class_name": "sofa",
+          "score": 0.9626,
+          "bbox": [
+            341.17,
+            224.35,
+            592.25,
+            420.92
+          ]
+        },
+        {
+          "class_name": "rug",
+          "score": 0.9156,
+          "bbox": [
+            225.65,
+            317.81,
+            316.8,
+            404.24
+          ]
+        }
+      ],
+      "verified_annotations": [],
+      "cycle_added": 1
+    },
+    {
+      "image_id": 25,
+      "file_name": "000000010707.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000010707.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [
+        {
+          "class_name": "sofa",
+          "score": 0.927,
+          "bbox": [
+            0.0,
+            194.02,
+            282.54,
+            431.88
+          ]
+        },
+        {
+          "class_name": "sofa",
+          "score": 0.9101,
+          "bbox": [
+            323.67,
+            222.91,
+            639.89,
+            480.0
+          ]
+        }
+      ],
+      "verified_annotations": [],
+      "cycle_added": 1
+    },
+    {
+      "image_id": 91,
+      "file_name": "000000036936.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000036936.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [
+        {
+          "class_name": "sofa",
+          "score": 0.9313,
+          "bbox": [
+            234.55,
+            121.4,
+            640.0,
+            404.0
+          ]
+        }
+      ],
+      "verified_annotations": [],
+      "cycle_added": 1
+    },
+    {
+      "image_id": 41,
+      "file_name": "000000015497.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000015497.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [
+        {
+          "class_name": "sofa",
+          "score": 0.8571,
+          "bbox": [
+            0.42,
+            0.0,
+            640.0,
+            479.79
+          ]
+        }
+      ],
+      "verified_annotations": [],
+      "cycle_added": 1
+    }
+  ]
+}

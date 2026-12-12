@@ -1,0 +1,110 @@
+{
+    "info": {
+        "description": "Dataset incrementale BOSS SAPD - Versione v2_random",
+        "version": "v2_random",
+        "year": 2026,
+        "contributor": "Active Learning & Simulated Oracle Pipeline",
+        "provenance": {
+            "annotator_model": "CompositeAnnotator",
+            "strategy": "Random",
+            "confidence_threshold": 0.55,
+            "source": "oracle_verified"
+        }
+    },
+    "licenses": [
+        {
+            "id": 1,
+            "name": "Research Only",
+            "url": ""
+        }
+    ],
+    "categories": [
+        {
+            "id": 1,
+            "name": "obstacle"
+        }
+    ],
+    "images": [
+        {
+            "id": 23,
+            "file_name": "000000010092.jpg",
+            "width": 640,
+            "height": 426
+        },
+        {
+            "id": 96,
+            "file_name": "000000039477.jpg",
+            "width": 640,
+            "height": 421
+        },
+        {
+            "id": 25,
+            "file_name": "000000010707.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 91,
+            "file_name": "000000036936.jpg",
+            "width": 640,
+            "height": 404
+        },
+        {
+            "id": 41,
+            "file_name": "000000015497.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 90,
+            "file_name": "000000036844.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 40,
+            "file_name": "000000015335.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 1,
+            "file_name": "000000000139.jpg",
+            "width": 640,
+            "height": 426
+        },
+        {
+            "id": 72,
+            "file_name": "000000029596.jpg",
+            "width": 640,
+            "height": 428
+        },
+        {
+            "id": 45,
+            "file_name": "000000016958.jpg",
+            "width": 640,
+            "height": 428
+        }
+    ],
+    "annotations": [
+        {
+            "id": 1,
+            "image_id": 23,
+            "category_id": 1,
+            "bbox": [
+                93.61,
+                187.21,
+                345.76,
+                189.12
+            ],
+            "area": 65390.13,
+            "iscrowd": 0,
+            "provenance": {
+                "annotator_model": "CompositeAnnotator",
+                "strategy": "Random",
+                "confidence_threshold": 0.55,
+                "source": "oracle_verified"
+            }
+        }
+    ]
+}
