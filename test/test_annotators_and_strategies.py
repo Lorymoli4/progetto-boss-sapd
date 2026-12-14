@@ -4,6 +4,7 @@ from src.annotators.composite_annotator import CompositeAnnotator
 from src.active_learning.strategies import ActiveLearningStrategies
 from unittest.mock import patch
 from src.annotators.annotator_factory import AnnotatorFactory
+import pytest
 
 class _StubAnnotator(BaseAnnotator):
     def __init__(self, outputs: List[Dict[str, Any]]):
@@ -58,14 +59,23 @@ def test_diversity_sampling_maximizes_embedding_distance():
 
 
 def test_annotator_factory_creates_composite_and_rejects_unknown():
-    with patch("src.annotators.yolo_world_annotator.YOLOWorld"), \
-         patch("src.annotators.traditional_yolo_annotator.YOLO"):
-        teacher = AnnotatorFactory.create_annotator("composite")
-        assert isinstance(teacher, CompositeAnnotator)
-        assert len(teacher.annotators) == 2
+    with patch("src.annotators.annotator_factory.YOLOWorldAnnotator") as mock_yw, \
+         patch("src.annotators.annotator_factory.TraditionalYOLOAnnotator") as mock_trad:
 
-    try:
-        AnnotatorFactory.create_annotator("unknown_model")
-        assert False, "Doveva sollevare ValueError"
-    except ValueError:
-        assert True
+        annotator = AnnotatorFactory.create_annotator(
+            "composite",
+            {
+                "yolo_world_weights": "weights/yolov8s-world.pt",
+                "traditional_weights": "weights/yolov8n.pt",
+                "confidence_threshold": 0.55,
+                "iou_threshold": 0.50,
+            },
+        )
+
+        assert isinstance(annotator, CompositeAnnotator)
+        assert len(annotator.annotators) == 2
+        mock_yw.assert_called_once()
+        mock_trad.assert_called_once()
+
+    with pytest.raises(ValueError):
+        AnnotatorFactory.create_annotator("modello_inesistente", {})

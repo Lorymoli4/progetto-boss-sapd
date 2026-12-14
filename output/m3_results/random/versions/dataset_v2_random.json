@@ -3,173 +3,13 @@
   "dataset_version": "v2",
   "strategy": "Random",
   "annotator": "CompositeAnnotator",
-  "created_at": "2026-12-05T18:25:51.577959+00:00",
+  "created_at": "2026-12-14T09:43:20.000947+00:00",
   "total_images": 10,
   "images": [
     {
-      "image_id": 23,
-      "file_name": "000000010092.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000010092.jpg",
-      "provenance": {
-        "annotator_model": "CompositeAnnotator",
-        "strategy": "Random",
-        "confidence_threshold": 0.55,
-        "source": "oracle_verified"
-      },
-      "pre_labels": [
-        {
-          "class_name": "bed",
-          "score": 0.7061,
-          "bbox": [
-            90.78,
-            51.56,
-            438.96,
-            420.7
-          ]
-        }
-      ],
-      "verified_annotations": [
-        {
-          "id": 236,
-          "image_id": 23,
-          "category_id": 1,
-          "bbox": [
-            93.61000000000001,
-            187.21,
-            345.76,
-            189.12
-          ],
-          "area": 65390.1312,
-          "iscrowd": 0,
-          "supercategory": "furniture"
-        }
-      ],
-      "cycle_added": 1
-    },
-    {
-      "image_id": 96,
-      "file_name": "000000039477.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000039477.jpg",
-      "provenance": {
-        "annotator_model": "CompositeAnnotator",
-        "strategy": "Random",
-        "confidence_threshold": 0.55,
-        "source": "oracle_verified"
-      },
-      "pre_labels": [
-        {
-          "class_name": "sofa",
-          "score": 0.9626,
-          "bbox": [
-            341.17,
-            224.35,
-            592.25,
-            420.92
-          ]
-        },
-        {
-          "class_name": "rug",
-          "score": 0.9156,
-          "bbox": [
-            225.65,
-            317.81,
-            316.8,
-            404.24
-          ]
-        }
-      ],
-      "verified_annotations": [],
-      "cycle_added": 1
-    },
-    {
-      "image_id": 25,
-      "file_name": "000000010707.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000010707.jpg",
-      "provenance": {
-        "annotator_model": "CompositeAnnotator",
-        "strategy": "Random",
-        "confidence_threshold": 0.55,
-        "source": "oracle_verified"
-      },
-      "pre_labels": [
-        {
-          "class_name": "sofa",
-          "score": 0.927,
-          "bbox": [
-            0.0,
-            194.02,
-            282.54,
-            431.88
-          ]
-        },
-        {
-          "class_name": "sofa",
-          "score": 0.9101,
-          "bbox": [
-            323.67,
-            222.91,
-            639.89,
-            480.0
-          ]
-        }
-      ],
-      "verified_annotations": [],
-      "cycle_added": 1
-    },
-    {
-      "image_id": 91,
-      "file_name": "000000036936.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000036936.jpg",
-      "provenance": {
-        "annotator_model": "CompositeAnnotator",
-        "strategy": "Random",
-        "confidence_threshold": 0.55,
-        "source": "oracle_verified"
-      },
-      "pre_labels": [
-        {
-          "class_name": "sofa",
-          "score": 0.9313,
-          "bbox": [
-            234.55,
-            121.4,
-            640.0,
-            404.0
-          ]
-        }
-      ],
-      "verified_annotations": [],
-      "cycle_added": 1
-    },
-    {
-      "image_id": 41,
-      "file_name": "000000015497.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000015497.jpg",
-      "provenance": {
-        "annotator_model": "CompositeAnnotator",
-        "strategy": "Random",
-        "confidence_threshold": 0.55,
-        "source": "oracle_verified"
-      },
-      "pre_labels": [
-        {
-          "class_name": "sofa",
-          "score": 0.8571,
-          "bbox": [
-            0.42,
-            0.0,
-            640.0,
-            479.79
-          ]
-        }
-      ],
-      "verified_annotations": [],
-      "cycle_added": 1
-    },
-    {
-      "image_id": 90,
-      "file_name": "000000036844.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000036844.jpg",
+      "image_id": 6213,
+      "file_name": "000000006213.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000006213.jpg",
       "provenance": {
         "annotator_model": "CompositeAnnotator",
         "strategy": "Random",
@@ -179,65 +19,20 @@
       "pre_labels": [
         {
           "class_name": "rug",
-          "score": 0.8549,
+          "score": 0.9843,
           "bbox": [
-            312.92,
-            291.4,
-            444.22,
-            350.21
-          ]
-        },
-        {
-          "class_name": "sofa",
-          "score": 0.8232,
-          "bbox": [
-            181.94,
-            254.84,
-            331.58,
-            378.54
-          ]
-        },
-        {
-          "class_name": "sofa",
-          "score": 0.6668,
-          "bbox": [
-            419.34,
-            283.52,
-            561.84,
-            409.27
+            212.7,
+            373.75,
+            333.13,
+            425.0
           ]
         }
       ],
       "verified_annotations": [],
-      "cycle_added": 2
+      "cycle_added": 1
     },
     {
-      "image_id": 40,
-      "file_name": "000000015335.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000015335.jpg",
-      "provenance": {
-        "annotator_model": "CompositeAnnotator",
-        "strategy": "Random",
-        "confidence_threshold": 0.55,
-        "source": "oracle_verified"
-      },
-      "pre_labels": [
-        {
-          "class_name": "sofa",
-          "score": 0.5977,
-          "bbox": [
-            3.71,
-            156.15,
-            638.23,
-            479.21
-          ]
-        }
-      ],
-      "verified_annotations": [],
-      "cycle_added": 2
-    },
-    {
-      "image_id": 1,
+      "image_id": 139,
       "file_name": "000000000139.jpg",
       "full_path": "data/homeobjects_3k/data\\000000000139.jpg",
       "provenance": {
@@ -259,12 +54,87 @@
         }
       ],
       "verified_annotations": [],
-      "cycle_added": 2
+      "cycle_added": 1
     },
     {
-      "image_id": 72,
-      "file_name": "000000029596.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000029596.jpg",
+      "image_id": 632,
+      "file_name": "000000000632.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000000632.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [
+        {
+          "class_name": "bed",
+          "score": 0.9084,
+          "bbox": [
+            0.1,
+            278.98,
+            398.55,
+            478.42
+          ]
+        },
+        {
+          "class_name": "rug",
+          "score": 0.795,
+          "bbox": [
+            457.32,
+            365.53,
+            493.13,
+            406.43
+          ]
+        }
+      ],
+      "verified_annotations": [
+        {
+          "segmentation": [
+            [
+              5.45,
+              269.03,
+              25.08,
+              273.39,
+              44.7,
+              289.75,
+              287.84,
+              318.09,
+              346.71,
+              321.36,
+              368.52,
+              333.36,
+              404.5,
+              419.49,
+              385.96,
+              468.55,
+              385.96,
+              475.1,
+              8.72,
+              471.82,
+              3.27,
+              266.85
+            ]
+          ],
+          "area": 64019.87940000001,
+          "iscrowd": 0,
+          "image_id": 632,
+          "bbox": [
+            3.27,
+            266.85,
+            401.23,
+            208.25
+          ],
+          "category_id": 1,
+          "id": 315724
+        }
+      ],
+      "cycle_added": 1
+    },
+    {
+      "image_id": 4495,
+      "file_name": "000000004495.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000004495.jpg",
       "provenance": {
         "annotator_model": "CompositeAnnotator",
         "strategy": "Random",
@@ -274,22 +144,42 @@
       "pre_labels": [
         {
           "class_name": "sofa",
-          "score": 0.9506,
+          "score": 0.9435,
           "bbox": [
-            0.0,
-            256.22,
-            250.91,
-            428.0
+            201.56,
+            198.6,
+            498.35,
+            374.99
+          ]
+        },
+        {
+          "class_name": "trash can",
+          "score": 0.7831,
+          "bbox": [
+            164.74,
+            202.04,
+            183.44,
+            240.61
+          ]
+        },
+        {
+          "class_name": "sofa",
+          "score": 0.577,
+          "bbox": [
+            2.1,
+            149.44,
+            154.24,
+            329.07
           ]
         }
       ],
       "verified_annotations": [],
-      "cycle_added": 2
+      "cycle_added": 1
     },
     {
-      "image_id": 45,
-      "file_name": "000000016958.jpg",
-      "full_path": "data/homeobjects_3k/data\\000000016958.jpg",
+      "image_id": 8762,
+      "file_name": "000000008762.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000008762.jpg",
       "provenance": {
         "annotator_model": "CompositeAnnotator",
         "strategy": "Random",
@@ -298,16 +188,86 @@
       },
       "pre_labels": [
         {
-          "class_name": "carpet",
-          "score": 0.596,
+          "class_name": "lamp post",
+          "score": 0.5639,
           "bbox": [
-            65.48,
-            331.65,
-            640.0,
-            428.0
+            300.27,
+            0.0,
+            503.33,
+            304.21
           ]
         }
       ],
+      "verified_annotations": [],
+      "cycle_added": 1
+    },
+    {
+      "image_id": 3156,
+      "file_name": "000000003156.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000003156.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [],
+      "verified_annotations": [],
+      "cycle_added": 2
+    },
+    {
+      "image_id": 8277,
+      "file_name": "000000008277.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000008277.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [],
+      "verified_annotations": [],
+      "cycle_added": 2
+    },
+    {
+      "image_id": 5001,
+      "file_name": "000000005001.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000005001.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [],
+      "verified_annotations": [],
+      "cycle_added": 2
+    },
+    {
+      "image_id": 8629,
+      "file_name": "000000008629.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000008629.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [],
+      "verified_annotations": [],
+      "cycle_added": 2
+    },
+    {
+      "image_id": 802,
+      "file_name": "000000000802.jpg",
+      "full_path": "data/homeobjects_3k/data\\000000000802.jpg",
+      "provenance": {
+        "annotator_model": "CompositeAnnotator",
+        "strategy": "Random",
+        "confidence_threshold": 0.55,
+        "source": "oracle_verified"
+      },
+      "pre_labels": [],
       "verified_annotations": [],
       "cycle_added": 2
     }

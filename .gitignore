@@ -224,13 +224,13 @@ __marimo__/
 weights/
 runs/
 
-# Immagini del dataset
-data/homeobjects_3k/data/
-*.jpg
-*.jpeg
-*.png
+# Dataset e archivi grezzi scaricati
+data/
 
-# Output di benchmark e visualizzazioni pesanti (tranne i risultati ufficiali M2)
+# Output di benchmark e training runs (tranne i risultati ufficiali M2 e il report M3)
 output/*
 !output/m2_results/
 !output/m2_results/**/*.jpg
+!output/m3_results/
+output/m3_results/*
+!output/m3_results/m3_learning_curves_report.json

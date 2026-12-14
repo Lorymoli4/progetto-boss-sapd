@@ -26,48 +26,67 @@
     ],
     "images": [
         {
-            "id": 97,
-            "file_name": "000000039484.jpg",
+            "id": 8762,
+            "file_name": "000000008762.jpg",
             "width": 640,
-            "height": 437
+            "height": 427
         },
         {
-            "id": 45,
-            "file_name": "000000016958.jpg",
-            "width": 640,
-            "height": 428
+            "id": 4495,
+            "file_name": "000000004495.jpg",
+            "width": 500,
+            "height": 375
         },
         {
-            "id": 40,
-            "file_name": "000000015335.jpg",
-            "width": 640,
-            "height": 480
+            "id": 9772,
+            "file_name": "000000009772.jpg",
+            "width": 550,
+            "height": 640
         },
         {
-            "id": 50,
-            "file_name": "000000018150.jpg",
+            "id": 1993,
+            "file_name": "000000001993.jpg",
             "width": 640,
-            "height": 480
+            "height": 419
         },
         {
-            "id": 23,
-            "file_name": "000000010092.jpg",
+            "id": 632,
+            "file_name": "000000000632.jpg",
             "width": 640,
-            "height": 426
+            "height": 483
         }
     ],
     "annotations": [
         {
             "id": 1,
-            "image_id": 23,
+            "image_id": 1993,
             "category_id": 1,
             "bbox": [
-                93.61,
-                187.21,
-                345.76,
-                189.12
+                258.93,
+                194.91,
+                355.92,
+                219.38
             ],
-            "area": 65390.13,
+            "area": 78081.73,
+            "iscrowd": 0,
+            "provenance": {
+                "annotator_model": "CompositeAnnotator",
+                "strategy": "Uncertainty",
+                "confidence_threshold": 0.55,
+                "source": "oracle_verified"
+            }
+        },
+        {
+            "id": 2,
+            "image_id": 632,
+            "category_id": 1,
+            "bbox": [
+                3.27,
+                266.85,
+                401.23,
+                208.25
+            ],
+            "area": 83556.15,
             "iscrowd": 0,
             "provenance": {
                 "annotator_model": "CompositeAnnotator",

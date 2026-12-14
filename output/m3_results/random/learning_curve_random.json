@@ -6,22 +6,22 @@
       "strategy": "Random",
       "dataset_version": "v1",
       "cumulative_labeled_images": 5,
-      "teacher_avg_latency_ms": 321.23,
+      "teacher_avg_latency_ms": 303.48,
       "oracle_validation": {
         "confirmed_tp": 1,
-        "removed_fp": 6,
+        "removed_fp": 7,
         "added_fn": 0,
-        "total_oracle_edits": 6,
-        "prelabel_precision": 0.1429,
+        "total_oracle_edits": 7,
+        "prelabel_precision": 0.125,
         "prelabel_recall": 1.0
       },
       "student_test_metrics": {
-        "precision": 0.6525,
+        "precision": 0.788,
         "recall": 0.2,
-        "map50": 0.1989,
-        "map50_95": 0.1386
+        "map50": 0.1991,
+        "map50_95": 0.1984
       },
-      "train_and_eval_time_sec": 15.29,
+      "train_and_eval_time_sec": 19.51,
       "artifacts": {
         "snapshot_path": "output/m3_results\\random\\versions\\dataset_v1_random.json",
         "coco_path": "output/m3_results\\random\\standard_exports\\coco\\v1_random\\annotations_v1_random.json",
@@ -34,22 +34,22 @@
       "strategy": "Random",
       "dataset_version": "v2",
       "cumulative_labeled_images": 10,
-      "teacher_avg_latency_ms": 265.22,
+      "teacher_avg_latency_ms": 233.09,
       "oracle_validation": {
         "confirmed_tp": 0,
-        "removed_fp": 7,
+        "removed_fp": 0,
         "added_fn": 0,
-        "total_oracle_edits": 7,
+        "total_oracle_edits": 0,
         "prelabel_precision": 0.0,
         "prelabel_recall": 0.0
       },
       "student_test_metrics": {
-        "precision": 0.7875,
+        "precision": 0.7969,
         "recall": 0.2,
-        "map50": 0.2016,
-        "map50_95": 0.2005
+        "map50": 0.1989,
+        "map50_95": 0.1983
       },
-      "train_and_eval_time_sec": 18.98,
+      "train_and_eval_time_sec": 28.59,
       "artifacts": {
         "snapshot_path": "output/m3_results\\random\\versions\\dataset_v2_random.json",
         "coco_path": "output/m3_results\\random\\standard_exports\\coco\\v2_random\\annotations_v2_random.json",

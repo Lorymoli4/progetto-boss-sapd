@@ -26,48 +26,48 @@
     ],
     "images": [
         {
-            "id": 23,
-            "file_name": "000000010092.jpg",
+            "id": 6213,
+            "file_name": "000000006213.jpg",
+            "width": 640,
+            "height": 425
+        },
+        {
+            "id": 139,
+            "file_name": "000000000139.jpg",
             "width": 640,
             "height": 426
         },
         {
-            "id": 96,
-            "file_name": "000000039477.jpg",
+            "id": 632,
+            "file_name": "000000000632.jpg",
             "width": 640,
-            "height": 421
+            "height": 483
         },
         {
-            "id": 25,
-            "file_name": "000000010707.jpg",
-            "width": 640,
-            "height": 480
+            "id": 4495,
+            "file_name": "000000004495.jpg",
+            "width": 500,
+            "height": 375
         },
         {
-            "id": 91,
-            "file_name": "000000036936.jpg",
+            "id": 8762,
+            "file_name": "000000008762.jpg",
             "width": 640,
-            "height": 404
-        },
-        {
-            "id": 41,
-            "file_name": "000000015497.jpg",
-            "width": 640,
-            "height": 480
+            "height": 427
         }
     ],
     "annotations": [
         {
             "id": 1,
-            "image_id": 23,
+            "image_id": 632,
             "category_id": 1,
             "bbox": [
-                93.61,
-                187.21,
-                345.76,
-                189.12
+                3.27,
+                266.85,
+                401.23,
+                208.25
             ],
-            "area": 65390.13,
+            "area": 83556.15,
             "iscrowd": 0,
             "provenance": {
                 "annotator_model": "CompositeAnnotator",

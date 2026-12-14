@@ -26,78 +26,78 @@
     ],
     "images": [
         {
-            "id": 23,
-            "file_name": "000000010092.jpg",
+            "id": 6213,
+            "file_name": "000000006213.jpg",
             "width": 640,
-            "height": 426
+            "height": 425
         },
         {
-            "id": 96,
-            "file_name": "000000039477.jpg",
-            "width": 640,
-            "height": 421
-        },
-        {
-            "id": 25,
-            "file_name": "000000010707.jpg",
-            "width": 640,
-            "height": 480
-        },
-        {
-            "id": 91,
-            "file_name": "000000036936.jpg",
-            "width": 640,
-            "height": 404
-        },
-        {
-            "id": 41,
-            "file_name": "000000015497.jpg",
-            "width": 640,
-            "height": 480
-        },
-        {
-            "id": 90,
-            "file_name": "000000036844.jpg",
-            "width": 640,
-            "height": 480
-        },
-        {
-            "id": 40,
-            "file_name": "000000015335.jpg",
-            "width": 640,
-            "height": 480
-        },
-        {
-            "id": 1,
+            "id": 139,
             "file_name": "000000000139.jpg",
             "width": 640,
             "height": 426
         },
         {
-            "id": 72,
-            "file_name": "000000029596.jpg",
+            "id": 632,
+            "file_name": "000000000632.jpg",
             "width": 640,
-            "height": 428
+            "height": 483
         },
         {
-            "id": 45,
-            "file_name": "000000016958.jpg",
+            "id": 4495,
+            "file_name": "000000004495.jpg",
+            "width": 500,
+            "height": 375
+        },
+        {
+            "id": 8762,
+            "file_name": "000000008762.jpg",
             "width": 640,
-            "height": 428
+            "height": 427
+        },
+        {
+            "id": 3156,
+            "file_name": "000000003156.jpg",
+            "width": 443,
+            "height": 640
+        },
+        {
+            "id": 8277,
+            "file_name": "000000008277.jpg",
+            "width": 612,
+            "height": 612
+        },
+        {
+            "id": 5001,
+            "file_name": "000000005001.jpg",
+            "width": 640,
+            "height": 480
+        },
+        {
+            "id": 8629,
+            "file_name": "000000008629.jpg",
+            "width": 640,
+            "height": 640
+        },
+        {
+            "id": 802,
+            "file_name": "000000000802.jpg",
+            "width": 424,
+            "height": 640
         }
     ],
     "annotations": [
         {
             "id": 1,
-            "image_id": 23,
+            "image_id": 632,
             "category_id": 1,
             "bbox": [
-                93.61,
-                187.21,
-                345.76,
-                189.12
+                3.27,
+                266.85,
+                401.23,
+                208.25
             ],
-            "area": 65390.13,
+            "area": 83556.15,
             "iscrowd": 0,
             "provenance": {
                 "annotator_model": "CompositeAnnotator",
