@@ -5,7 +5,7 @@ from typing import List, Dict, Tuple, Any
 
 class COCODatasetAdapter:
     """
-    Adapter per caricare dataset in formato COCO (es. HomeObjects-3K)
+    Adapter per caricare dataset in formato COCO (es. HomeObjects-3K e dataset unificati)
     e gestire il ciclo di etichettatura assistita per il progetto BOSS (RF1, RF3).
     """
 
@@ -23,9 +23,21 @@ class COCODatasetAdapter:
             return json.load(f)
 
     def _load_vocabulary(self) -> Dict[str, List[str]]:
-        """Carica il vocabolario e i prompt testuali da configurazione (RF3)."""
+        """
+        Carica il vocabolario e i prompt testuali da configurazione (RF3).
+        Se presente 'active_target_classes', filtra le sole classi attive per l'esperimento.
+        """
         data = self._load_json(self.config_vocab_path)
-        return data.get("target_classes", {})
+        all_targets = data.get("target_classes", {})
+        active_classes = data.get("active_target_classes")
+
+        if isinstance(active_classes, list) and len(active_classes) > 0:
+            return {
+                cls_name: all_targets[cls_name]
+                for cls_name in active_classes
+                if cls_name in all_targets
+            }
+        return all_targets
 
     def _load_coco_json(self) -> Dict[str, Any]:
         return self._load_json(self.annotation_path)
@@ -41,20 +53,24 @@ class COCODatasetAdapter:
         annotations = self.coco_data.get("annotations", [])
         categories = self.coco_data.get("categories", [])
 
-        # Mappa degli ID COCO relativi alle nostre classi target
+        # Mappa degli ID COCO relativi alle nostre classi target (case-insensitive)
+        target_names_lower = {name.lower(): name for name in self.target_class_names}
         target_cat_ids = {
-            cat["id"]: cat["name"]
+            cat["id"]: target_names_lower[cat["name"].lower()]
             for cat in categories
-            if cat["name"] in self.target_class_names
+            if cat["name"].lower() in target_names_lower
         }
 
         visible_annotations = []
         hidden_ground_truth = []
 
         for ann in annotations:
-            if ann["category_id"] in target_cat_ids:
-                # Etichetta della classe nuova da nascondere al modello
-                hidden_ground_truth.append(ann)
+            cat_id = ann["category_id"]
+            if cat_id in target_cat_ids:
+                # Etichetta della classe nuova da nascondere al modello, arricchita con il nome canonico
+                hidden_ann = dict(ann)
+                hidden_ann["category_name"] = target_cat_ids[cat_id]
+                hidden_ground_truth.append(hidden_ann)
             else:
                 # Etichetta tradizionale già nota
                 visible_annotations.append(ann)
@@ -95,3 +111,15 @@ class COCODatasetAdapter:
             else:
                 flat_prompts.append(str(main_class))
         return flat_prompts
+
+    def get_prompt_to_canonical_map(self) -> Dict[str, str]:
+        """
+        Restituisce la mappa inversa prompt_testuale (lowercase) -> classe_canonica.
+        """
+        mapping: Dict[str, str] = {}
+        for main_class, synonyms in self.vocabulary.items():
+            mapping[main_class.lower()] = main_class
+            if isinstance(synonyms, list):
+                for prompt in synonyms:
+                    mapping[prompt.lower()] = main_class
+        return mapping

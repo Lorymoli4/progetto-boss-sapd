@@ -1,5 +1,16 @@
-
 {
+    "known_classes": [
+        "person",
+        "chair",
+        "dining table",
+        "car",
+        "bicycle"
+    ],
+    "active_target_classes": [
+        "door",
+        "pole",
+        "bench"
+    ],
     "target_classes": {
         "door": [
             "door",
